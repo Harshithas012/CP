@@ -1,1 +1,1 @@
-# CP
+# CP project for local people
